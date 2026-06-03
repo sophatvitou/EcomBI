@@ -1,0 +1,20 @@
+name: 'ecommerce_transform'
+version: '1.0.0'
+
+profile: 'ecommerce_transform'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+models:
+  ecommerce_transform:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
+    recommendations:
+      +materialized: table

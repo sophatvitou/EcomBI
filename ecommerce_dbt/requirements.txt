@@ -1,0 +1,8 @@
+# For your Python extraction script
+requests
+pandas
+SQLAlchemy
+psycopg2-binary
+
+# For Member 3's dbt code
+dbt-postgres

@@ -1,0 +1,68 @@
+# Environment & Credentials
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets.yaml
+
+# Python
+node_modules/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.Python
+.venv/
+venv/
+ENV/
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+*.iml
+
+# Logs & Data
+logs/
+airflow/logs/
+*.log
+*.pot
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+
+# Cache & Artifacts
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+target/
+
+# dbt specific
+dbt_packages/
+dbt_modules/
+profiles.yml
+
+# Docker
+docker-compose.override.yaml
+
+# OS
+.DS_Store
+Thumbs.db
+.venv
+venv/
+env/
