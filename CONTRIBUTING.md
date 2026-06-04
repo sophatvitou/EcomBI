@@ -21,7 +21,7 @@ Thank you for your interest in contributing to the **EcomBI** project! This docu
 ### 1. Clone the Repository
 
 ```bash
-git clone git@github.com:Seakty/EcomBI.git
+git clone git@github.com:sophatvitou/EcomBI.git
 cd EcomBI/data-eng-project
 ```
 

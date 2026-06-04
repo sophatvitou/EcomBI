@@ -1,6 +1,6 @@
 # 👥 Adding Team Members to GitHub Repository
 
-Your project is now live at: **https://github.com/Seakty/EcomBI**
+Your project is now live at: **https://github.com/sophatvitou/EcomBI**
 
 Follow this guide to add your team members and set up proper permissions.
 
@@ -11,12 +11,12 @@ Follow this guide to add your team members and set up proper permissions.
 ### Method 1: Via GitHub Web Interface (Recommended)
 
 1. **Go to Your Repository Settings**
-   - Navigate to https://github.com/Seakty/EcomBI
+   - Navigate to https://github.com/sophatvitou/EcomBI
    - Click **⚙️ Settings** (top right)
 
 2. **Go to Collaborators**
    - Left sidebar: **Collaborators and teams**
-   - Or direct link: https://github.com/Seakty/EcomBI/settings/access
+   - Or direct link: https://github.com/sophatvitou/EcomBI/settings/access
 
 3. **Invite Team Members**
    - Click **Add people** button
@@ -63,7 +63,7 @@ Once you've added a team member, share this with them:
 - [ ] Accept the GitHub invitation email
 - [ ] Clone the repository:
   ```bash
-  git clone git@github.com:Seakty/EcomBI.git
+  git clone git@github.com:sophatvitou/EcomBI.git
   cd EcomBI/data-eng-project
   ```
 
@@ -99,7 +99,7 @@ Once you've added a team member, share this with them:
 ```bash
 # View all team members with permissions
 curl -H "Authorization: token YOUR_TOKEN" \
-  https://api.github.com/repos/Seakty/EcomBI/collaborators
+  https://api.github.com/repos/sophatvitou/EcomBI/collaborators
 ```
 
 ---
@@ -185,7 +185,7 @@ A: Make sure they accepted the invitation in their email.
 
 ## 🚀 Your Repository is Ready!
 
-**Repository URL**: https://github.com/Seakty/EcomBI
+**Repository URL**: https://github.com/sophatvitou/EcomBI
 
 **What's Included in Push**:
 - ✅ Complete project source code

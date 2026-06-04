@@ -509,7 +509,7 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 For issues, questions, or suggestions:
 
-- 📧 Email: sambathseakty@gmail.com
+- 📧 Email: sophatvitou@example.com
 - 🐛 GitHub Issues: [Create an issue](https://github.com/yourusername/ecommerce-data-pipeline/issues)
 
 ---

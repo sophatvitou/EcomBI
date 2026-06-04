@@ -15,7 +15,7 @@ This guide helps team members quickly set up the development environment.
 ### Step 1: Clone Repository
 
 ```bash
-git clone git@github.com:Seakty/EcomBI.git
+git clone git@github.com:sophatvitou/EcomBI.git
 cd EcomBI/data-eng-project
 ```
 
