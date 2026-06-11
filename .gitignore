@@ -5,6 +5,9 @@
 *.pem
 *.key
 secrets.yaml
+TEAM_SETUP.md
+*password*
+*credentials*
 
 # Python
 node_modules/
