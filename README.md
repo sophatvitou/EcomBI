@@ -316,8 +316,8 @@ docker exec airflow-scheduler airflow dags list
    - **Host**: `postgres`
    - **Port**: `5432`
    - **Database**: `ecommerce_db`
-   - **Username**: `admin`
-   - **Password**: `admin123`
+   - **Username**: `****`
+   - **Password**: `****`
 
 #### Option 2: Command Line
 ```bash
